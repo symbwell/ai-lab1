@@ -1,0 +1,126 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+
+    background-image: url("./d784239fed9996ee0c1501bcc8348bf2.jpg");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.container {
+    width: 1024px;
+    margin: 5vh auto;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 3px 3px 15px #000;
+}
+
+.nwn-logo {
+    margin: 0 auto;
+    display: block;
+}
+
+header > nav > ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header > nav > ul a {
+    text-align: center;
+    color: black;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+header > nav > ul a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 15px;
+}
+
+h1 {
+    font-size: 22px;
+    color: red;
+}
+
+h2 {
+    font-size: 20px;
+    color: green;
+}
+
+h3 {
+    font-size: 18px;
+    color: blue;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        width: 90%;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 90%;
+        padding: 10px;
+        margin-top: 2vh;
+        margin-bottom: 2vh;
+    }
+
+    header > nav > ul {
+        flex-direction: column;
+    }
+
+    header > nav > ul li {
+        margin: 8px 0;
+    }
+    
+    header > nav > ul a {
+        font-size: 22px;
+    }
+
+    .nwn-logo {
+        max-width: 90%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+    
+    .gallery-images {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    header > nav > ul a {
+        font-size: 20px;
+    }
+}
+
+.animated-elements {
+    border: 1px solid #000;
+    padding: 5px;
+}

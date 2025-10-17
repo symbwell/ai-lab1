@@ -1,0 +1,164 @@
+/* Prosty reset stylów dla spójności */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    /* NOWE, bardziej klimatyczne tło */
+    background-image: url('https://www.transparenttextures.com/patterns/dark-leather.png');
+    background-color: #3e3325; /* Ciemniejszy kolor pod teksturą */
+    color: #e5d6b4; /* Jaśniejszy kolor tekstu dla lepszego kontrastu */
+    text-align: center;
+    margin: 0 auto;
+    max-width: 900px;
+    border-left: 5px solid #a47b4a;
+    border-right: 5px solid #a47b4a;
+    box-shadow: 0 0 20px rgba(0,0,0,0.8);
+}
+
+header {
+    background-color: rgba(0,0,0,0.3);
+    padding: 15px;
+    border-bottom: 5px solid #a47b4a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nwn-logo {
+    width: 250px;
+    filter: brightness(0) invert(1) drop-shadow(2px 2px 2px #000);
+}
+
+.dnd-logo {
+    width: 150px;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #ffcc00;
+    text-decoration: none;
+    font-size: 1.2em;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000;
+}
+
+nav ul li a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: rgba(20, 15, 10, 0.4);
+    /* NOWA, ozdobna ramka */
+    border: 10px solid transparent;
+    border-image: url('https://i.pinimg.com/originals/05/85/33/05853313d3957297e06a374a58434a9b.png') 30 stretch;
+    margin-bottom: 20px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5) inset;
+}
+
+.title-text {
+    font-family: 'MedievalSharp', Georgia, serif; /* Można dodać bardziej stylizowaną czcionkę */
+    color: #ffdd99;
+    text-shadow: 2px 2px 3px #000;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+    color: #d7c3a3; /* Lepszy kolor dla czytelności */
+}
+
+.animated-elements {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.spinning-sword, .magic-spell {
+    width: 100px;
+    height: 100px;
+    border-radius: 10px;
+}
+
+/* NOWE style dla listy z ikonami mieczy */
+#features ul {
+    list-style-type: none; /* Ukrywamy domyślne kropki */
+    text-align: left;
+    margin-left: 20px;
+    padding-left: 0;
+}
+
+#features li {
+    margin-bottom: 15px;
+    padding-left: 35px; /* Robimy miejsce na ikonę */
+    position: relative;
+    line-height: 1.4;
+    font-size: 1.1em;
+}
+
+#features li::before {
+    content: '';
+    display: block;
+    width: 25px; /* Rozmiar ikony */
+    height: 25px; /* Rozmiar ikony */
+    background-image: url('https://cdn-icons-png.flaticon.com/512/89/89498.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0;
+    top: 0;
+    filter: invert(80%); /* Zmieniamy kolor ikony, aby pasowała do tła */
+}
+
+/* NOWY GIF na środku sekcji */
+.center-gif {
+    margin-bottom: 20px;
+}
+
+.crossed-swords {
+    width: 120px;
+    mix-blend-mode: screen; /* Efekt, aby GIF lepiej wtapiał się w tło */
+    filter: brightness(1.2);
+}
+
+.gallery-images {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.gallery-images img {
+    width: 250px;
+    border: 3px solid #a47b4a;
+    margin: 10px;
+    box-shadow: 3px 3px 5px rgba(0,0,0,0.5);
+}
+
+footer {
+    background-color: rgba(0,0,0,0.3);
+    padding: 10px;
+    border-top: 5px solid #a47b4a;
+    font-size: 0.8em;
+    color: #a47b4a;
+}
